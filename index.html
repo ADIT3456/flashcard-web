@@ -1,0 +1,413 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>flashcard-hika — Belajar Hiragana & Katakana dengan Flashcard</title>
+  <meta name="description" content="Aplikasi flashcard gratis untuk menghafal Hiragana dan Katakana. Dilengkapi audio pengucapan, mode latihan acak/berurutan, dan bisa dipakai offline. Download APK gratis.">
+  <meta name="keywords" content="flashcard jepang, belajar hiragana, belajar katakana, flashcard hika, apk flashcard bahasa jepang, huruf jepang pemula">
+  <meta name="author" content="flashcard-hika">
+  <link rel="canonical" href="https://flashcardhika.my.id/">
+  <meta name="robots" content="index, follow">
+
+  <!-- Open Graph / Facebook -->
+  <meta property="og:type" content="website">
+  <meta property="og:url" content="https://flashcardhika.my.id/">
+  <meta property="og:title" content="flashcard-hika — Belajar Hiragana & Katakana dengan Flashcard">
+  <meta property="og:description" content="Aplikasi flashcard gratis untuk menghafal Hiragana dan Katakana. Dilengkapi audio pengucapan, mode latihan acak/berurutan, dan bisa dipakai offline. Download APK gratis.">
+  <meta property="og:image" content="https://flashcardhika.my.id/assets/logo.png">
+  <meta property="og:site_name" content="flashcard-hika">
+  <meta property="og:locale" content="id_ID">
+
+  <!-- Twitter -->
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:url" content="https://flashcardhika.my.id/">
+  <meta name="twitter:title" content="flashcard-hika — Belajar Hiragana & Katakana dengan Flashcard">
+  <meta name="twitter:description" content="Aplikasi flashcard gratis untuk menghafal Hiragana dan Katakana. Dilengkapi audio pengucapan, mode latihan acak/berurutan, dan bisa dipakai offline. Download APK gratis.">
+  <meta name="twitter:image" content="https://flashcardhika.my.id/assets/logo.png">
+
+  <!-- Favicon -->
+  <link rel="icon" type="image/png" href="assets/favicon.png">
+  <link rel="apple-touch-icon" href="assets/logo.png">
+  <meta name="theme-color" content="#2563eb">
+
+  <!-- Stylesheet -->
+  <link rel="stylesheet" href="style.css">
+
+  <!-- Structured Data / JSON-LD (SoftwareApplication) -->
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "SoftwareApplication",
+    "name": "flashcard-hika",
+    "operatingSystem": "Android",
+    "applicationCategory": "EducationalApplication",
+    "description": "Aplikasi flashcard gratis untuk menghafal Hiragana dan Katakana. Dilengkapi audio pengucapan, mode latihan acak/berurutan, dan bisa dipakai offline. Download APK gratis.",
+    "offers": {
+      "@type": "Offer",
+      "price": "0",
+      "priceCurrency": "IDR"
+    },
+    "softwareVersion": "1.0.0",
+    "fileSize": "35MB",
+    "downloadUrl": "https://flashcardhika.my.id/downloads/flashcard-hika.apk",
+    "author": {
+      "@type": "Organization",
+      "name": "flashcard-hika"
+    }
+  }
+  </script>
+</head>
+<body>
+
+  <!-- Navigation Bar -->
+  <header class="navbar">
+    <div class="container nav-container">
+      <a href="#" class="brand" aria-label="flashcard-hika beranda">
+        <img src="assets/logo.png" alt="Logo flashcard-hika" width="38" height="38" class="brand-logo">
+        <span class="brand-name">flashcard-hika</span>
+      </a>
+
+      <nav aria-label="Navigasi Utama">
+        <ul class="nav-links">
+          <li><a href="#fitur" class="nav-link">Fitur</a></li>
+          <li><a href="#dokumentasi" class="nav-link">Dokumentasi</a></li>
+          <li><a href="#download" class="nav-link">Download</a></li>
+          <li>
+            <a href="https://github.com/ADIT3456/app-flashcard-hika" target="_blank" rel="noopener noreferrer" class="btn btn-secondary nav-btn" aria-label="Lihat repositori flashcard-hika di GitHub">
+              <svg class="btn-icon" viewBox="0 0 24 24" fill="currentColor" width="18" height="18" aria-hidden="true">
+                <path fill-rule="evenodd" clip-rule="evenodd" d="M12 2C6.477 2 2 6.484 2 12.017c0 4.425 2.865 8.18 6.839 9.504.5.092.682-.217.682-.483 0-.237-.008-.868-.013-1.703-2.782.605-3.369-1.343-3.369-1.343-.454-1.158-1.11-1.466-1.11-1.466-.908-.62.069-.608.069-.608 1.003.07 1.53 1.032 1.53 1.032.892 1.53 2.341 1.088 2.91.832.092-.647.35-1.088.636-1.338-2.22-.253-4.555-1.113-4.555-4.951 0-1.093.39-1.988 1.029-2.688-.103-.253-.446-1.272.098-2.65 0 0 .84-.27 2.75 1.026A9.564 9.564 0 0112 6.844c.85.004 1.705.115 2.504.337 1.909-1.296 2.747-1.027 2.747-1.027.546 1.379.202 2.398.1 2.651.64.7 1.028 1.595 1.028 2.688 0 3.848-2.339 4.695-4.566 4.943.359.309.678.92.678 1.855 0 1.338-.012 2.419-.012 2.747 0 .268.18.58.688.482A10.019 10.019 0 0022 12.017C22 6.484 17.522 2 12 2z"></path>
+              </svg>
+              GitHub
+            </a>
+          </li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <!-- Hero Section -->
+    <section class="hero" id="beranda" aria-label="Hero Section">
+      <div class="container hero-grid">
+        
+        <!-- Hero Text & CTA -->
+        <div class="hero-content">
+          <div class="release-badge">
+            <span class="badge-dot" aria-hidden="true"></span>
+            <span>Versi 1.0.0 Siap Diunduh</span>
+          </div>
+
+          <h1 class="headline">
+            Hafal Kana Jepang,<br>
+            <span class="highlight">Tanpa Drama</span>
+          </h1>
+
+          <p class="subheadline">
+            Flashcard sederhana untuk Hiragana &amp; Katakana — cocok buat pemula yang baru mulai belajar Jepang.
+          </p>
+
+          <div class="cta-group">
+            <a href="#download" class="btn btn-primary" aria-label="Download APK flashcard-hika sekarang">
+              <svg class="btn-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"></path>
+                <polyline points="7 10 12 15 17 10"></polyline>
+                <line x1="12" y1="15" x2="12" y2="3"></line>
+              </svg>
+              Download APK
+            </a>
+
+            <a href="https://github.com/ADIT3456/app-flashcard-hika" target="_blank" rel="noopener noreferrer" class="btn btn-secondary" aria-label="Lihat kode sumber flashcard-hika di GitHub">
+              <svg class="btn-icon" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+                <path fill-rule="evenodd" clip-rule="evenodd" d="M12 2C6.477 2 2 6.484 2 12.017c0 4.425 2.865 8.18 6.839 9.504.5.092.682-.217.682-.483 0-.237-.008-.868-.013-1.703-2.782.605-3.369-1.343-3.369-1.343-.454-1.158-1.11-1.466-1.11-1.466-.908-.62.069-.608.069-.608 1.003.07 1.53 1.032 1.53 1.032.892 1.53 2.341 1.088 2.91.832.092-.647.35-1.088.636-1.338-2.22-.253-4.555-1.113-4.555-4.951 0-1.093.39-1.988 1.029-2.688-.103-.253-.446-1.272.098-2.65 0 0 .84-.27 2.75 1.026A9.564 9.564 0 0112 6.844c.85.004 1.705.115 2.504.337 1.909-1.296 2.747-1.027 2.747-1.027.546 1.379.202 2.398.1 2.651.64.7 1.028 1.595 1.028 2.688 0 3.848-2.339 4.695-4.566 4.943.359.309.678.92.678 1.855 0 1.338-.012 2.419-.012 2.747 0 .268.18.58.688.482A10.019 10.019 0 0022 12.017C22 6.484 17.522 2 12 2z"></path>
+              </svg>
+              Lihat di GitHub
+            </a>
+          </div>
+
+          <div class="trust-badges">
+            <div class="trust-item">
+              <svg class="trust-check" viewBox="0 0 20 20" fill="currentColor" aria-hidden="true">
+                <path fill-rule="evenodd" d="M10 18a8 8 0 100-16 8 8 0 000 16zm3.707-9.293a1 1 0 00-1.414-1.414L9 10.586 7.707 9.293a1 1 0 00-1.414 1.414l2 2a1 1 0 001.414 0l4-4z" clip-rule="evenodd" />
+              </svg>
+              <span>100% Gratis &amp; Bebas Iklan</span>
+            </div>
+            <div class="trust-item">
+              <svg class="trust-check" viewBox="0 0 20 20" fill="currentColor" aria-hidden="true">
+                <path fill-rule="evenodd" d="M10 18a8 8 0 100-16 8 8 0 000 16zm3.707-9.293a1 1 0 00-1.414-1.414L9 10.586 7.707 9.293a1 1 0 00-1.414 1.414l2 2a1 1 0 001.414 0l4-4z" clip-rule="evenodd" />
+              </svg>
+              <span>Bisa Dipakai Offline</span>
+            </div>
+            <div class="trust-item">
+              <svg class="trust-check" viewBox="0 0 20 20" fill="currentColor" aria-hidden="true">
+                <path fill-rule="evenodd" d="M10 18a8 8 0 100-16 8 8 0 000 16zm3.707-9.293a1 1 0 00-1.414-1.414L9 10.586 7.707 9.293a1 1 0 00-1.414 1.414l2 2a1 1 0 001.414 0l4-4z" clip-rule="evenodd" />
+              </svg>
+              <span>Ukuran Ringan (~35 MB)</span>
+            </div>
+          </div>
+        </div>
+
+        <!-- Phone App Mockup (Interactive UI Representation) -->
+        <div class="mockup-wrapper" aria-hidden="true">
+          <div class="mockup-glow"></div>
+          <div class="phone-frame">
+            <div class="phone-notch">
+              <div class="notch-camera"></div>
+            </div>
+
+            <div class="phone-screen">
+              <!-- App Bar -->
+              <div class="app-header">
+                <div class="app-title-wrap">
+                  <img src="assets/logo.png" alt="Icon flashcard-hika" width="22" height="22" class="app-mini-icon">
+                  <span class="app-title">flashcard-hika</span>
+                </div>
+                <span class="app-mode-badge">Berurutan</span>
+              </div>
+
+              <!-- App Main Body -->
+              <div class="app-body">
+                <!-- Mode Switcher Tabs -->
+                <div class="app-nav-tabs">
+                  <div class="app-tab active">Hiragana</div>
+                  <div class="app-tab">Katakana</div>
+                </div>
+
+                <!-- Flashcard Box -->
+                <div class="flashcard-box">
+                  <span class="card-kana-char">あ</span>
+                  <span class="card-romaji">a</span>
+                  
+                  <div class="audio-play-btn">
+                    <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                      <polygon points="11 5 6 9 2 9 2 15 6 15 11 19 11 5"></polygon>
+                      <path d="M19.07 4.93a10 10 0 0 1 0 14.14M15.54 8.46a5 5 0 0 1 0 7.07"></path>
+                    </svg>
+                    <span>Dengar Suara</span>
+                  </div>
+                </div>
+
+                <!-- Controls & Progress -->
+                <div class="app-controls">
+                  <button type="button" class="app-ctrl-btn">
+                    <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                      <polyline points="15 18 9 12 15 6"></polyline>
+                    </svg>
+                    Sebelumnya
+                  </button>
+
+                  <span class="app-card-counter">1 / 46</span>
+
+                  <button type="button" class="app-ctrl-btn primary">
+                    Selanjutnya
+                    <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                      <polyline points="9 18 15 12 9 6"></polyline>
+                    </svg>
+                  </button>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+
+      </div>
+    </section>
+
+    <!-- Section: Fitur Unggulan (4 Poin Sesuai Ketentuan) -->
+    <section class="section" id="fitur" aria-labelledby="fitur-heading">
+      <div class="container">
+        <div class="section-header">
+          <span class="section-tag">Fitur Utama</span>
+          <h2 class="section-title" id="fitur-heading">Fitur Unggulan</h2>
+          <p class="section-desc">Dirancang simpel, fokus, dan efektif agar kamu bisa menguasai huruf dasar Jepang secepat mungkin tanpa hambatan.</p>
+        </div>
+
+        <div class="features-grid">
+          <!-- Fitur 1 -->
+          <article class="feature-card">
+            <div class="feature-icon-box" aria-hidden="true">
+              <svg class="feature-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                <rect x="3" y="3" width="18" height="18" rx="2" ry="2"></rect>
+                <line x1="3" y1="9" x2="21" y2="9"></line>
+                <line x1="9" y1="21" x2="9" y2="9"></line>
+              </svg>
+            </div>
+            <h3 class="feature-title">92 Kartu Lengkap</h3>
+            <p class="feature-text">Semua karakter dasar Hiragana dan Katakana/gojūon, tanpa terlewat. Fondasi kuat untuk membaca dan menulis bahasa Jepang.</p>
+          </article>
+
+          <!-- Fitur 2 -->
+          <article class="feature-card">
+            <div class="feature-icon-box" aria-hidden="true">
+              <svg class="feature-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                <polygon points="11 5 6 9 2 9 2 15 6 15 11 19 11 5"></polygon>
+                <path d="M19.07 4.93a10 10 0 0 1 0 14.14M15.54 8.46a5 5 0 0 1 0 7.07"></path>
+              </svg>
+            </div>
+            <h3 class="feature-title">Dengar Pengucapannya</h3>
+            <p class="feature-text">Tiap kartu bisa diputar audionya untuk cara baca yang benar. Latih pendengaran dan pelafalan aksen standar Jepang.</p>
+          </article>
+
+          <!-- Fitur 3 -->
+          <article class="feature-card">
+            <div class="feature-icon-box" aria-hidden="true">
+              <svg class="feature-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                <polyline points="16 3 21 3 21 8"></polyline>
+                <line x1="4" y1="20" x2="21" y2="3"></line>
+                <polyline points="21 16 21 21 16 21"></polyline>
+                <line x1="15" y1="15" x2="21" y2="21"></line>
+                <line x1="4" y1="4" x2="9" y2="9"></line>
+              </svg>
+            </div>
+            <h3 class="feature-title">Mode Berurutan atau Acak</h3>
+            <p class="feature-text">Latihan sesuai gaya belajar. Mulai berurutan dari baris A-I-U-E-O atau acak untuk menguji daya ingat refleksmu.</p>
+          </article>
+
+          <!-- Fitur 4 -->
+          <article class="feature-card">
+            <div class="feature-icon-box" aria-hidden="true">
+              <svg class="feature-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                <path d="M5 12.55a11 11 0 0 1 14.08 0"></path>
+                <path d="M1.42 9a16 16 0 0 1 21.16 0"></path>
+                <path d="M8.53 16.11a6 6 0 0 1 6.95 0"></path>
+                <line x1="12" y1="20" x2="12.01" y2="20"></line>
+                <line x1="1" y1="1" x2="23" y2="23"></line>
+              </svg>
+            </div>
+            <h3 class="feature-title">Ringan &amp; Offline</h3>
+            <p class="feature-text">Nggak perlu internet, install sekali langsung pakai. Belajar di mana saja tanpa khawatir kuota atau sinyal lemah.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- Section: Dokumentasi & Cara Pakai -->
+    <section class="section docs-section" id="dokumentasi" aria-labelledby="docs-heading">
+      <div class="container">
+        <div class="section-header">
+          <span class="section-tag">Dokumentasi</span>
+          <h2 class="section-title" id="docs-heading">Panduan Penggunaan &amp; Instalasi</h2>
+          <p class="section-desc">Cara cepat menginstal APK di smartphone Android dan memulai sesi belajarmu dalam hitungan menit.</p>
+        </div>
+
+        <div class="steps-grid">
+          <!-- Step 1 -->
+          <article class="step-card">
+            <div class="step-num" aria-hidden="true">1</div>
+            <h3 class="step-title">Unduh File APK</h3>
+            <p class="step-text">Klik tombol download di section bawah untuk mengunduh berkas <code>flashcard-hika.apk</code> resmi ke perangkat Android kamu.</p>
+            <div class="step-tip">
+              <strong>Info:</strong> Ukuran file hanya ~35 MB dan kompatibel mulai dari Android 6.0 ke atas.
+            </div>
+          </article>
+
+          <!-- Step 2 -->
+          <article class="step-card">
+            <div class="step-num" aria-hidden="true">2</div>
+            <h3 class="step-title">Izinkan Sumber Dikenal</h3>
+            <p class="step-text">Buka file APK yang telah diunduh. Jika muncul peringatan keamanan, pilih <strong>Pengaturan</strong> &gt; aktifkan <strong>Izinkan dari sumber ini</strong> (Allow from this source).</p>
+            <div class="step-tip">
+              <strong>Aman:</strong> Aplikasi ini 100% open source dan bebas dari malware maupun iklan.
+            </div>
+          </article>
+
+          <!-- Step 3 -->
+          <article class="step-card">
+            <div class="step-num" aria-hidden="true">3</div>
+            <h3 class="step-title">Mulai Latihan Flashcard</h3>
+            <p class="step-text">Buka aplikasi, pilih set karakter (Hiragana atau Katakana), atur mode latihan (Berurutan / Acak), dan tap kartu untuk mengecek pelafalan.</p>
+            <div class="step-tip">
+              <strong>Tips Belajar:</strong> Ulangi 10–15 menit setiap hari untuk hasil hafalan yang maksimal!
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- Section: Download -->
+    <section class="section download-section" id="download" aria-labelledby="download-heading">
+      <div class="container">
+        <div class="section-header">
+          <span class="section-tag">Unduh Sekarang</span>
+          <h2 class="section-title" id="download-heading">Download flashcard-hika</h2>
+          <p class="section-desc">Unduh berkas APK rilis resmi dan mulai kuasai huruf Kana hari ini.</p>
+        </div>
+
+        <div class="download-card">
+          <img src="assets/logo.png" alt="Logo resmi aplikasi flashcard-hika" width="72" height="72" class="download-app-icon">
+          <h3 class="download-app-name">flashcard-hika for Android</h3>
+          <p class="download-tagline">Versi Rilis Stabil 1.0.0 (Production)</p>
+
+          <div class="meta-info-grid">
+            <div class="meta-item">
+              <div class="meta-item-label">Versi</div>
+              <div class="meta-item-val">v1.0.0</div>
+            </div>
+            <div class="meta-item">
+              <div class="meta-item-label">Ukuran Berkas</div>
+              <div class="meta-item-val">~35 MB</div>
+            </div>
+            <div class="meta-item">
+              <div class="meta-item-label">Persyaratan</div>
+              <div class="meta-item-val">Android 6.0+</div>
+            </div>
+          </div>
+
+          <div class="download-actions">
+            <a href="downloads/flashcard-hika.apk" download="flashcard-hika.apk" class="btn btn-primary btn-large" aria-label="Unduh langsung file APK flashcard-hika versi 1.0.0">
+              <svg class="btn-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"></path>
+                <polyline points="7 10 12 15 17 10"></polyline>
+                <line x1="12" y1="15" x2="12" y2="3"></line>
+              </svg>
+              Download APK (v1.0.0)
+            </a>
+
+            <span class="download-note">Format: Standalone APK • Tanpa Google Play Service diperlukan</span>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- Footer -->
+  <footer class="footer">
+    <div class="container">
+      <div class="footer-top">
+        <div class="footer-brand-wrap">
+          <div class="footer-brand">
+            <img src="assets/logo.png" alt="Logo flashcard-hika" width="32" height="32" class="footer-brand-icon">
+            <span>flashcard-hika</span>
+          </div>
+          <p class="footer-desc">
+            Aplikasi flashcard ringan dan offline untuk belajar Hiragana &amp; Katakana Jepang secara efektif dan menyenangkan.
+          </p>
+        </div>
+
+        <div class="footer-nav">
+          <div class="footer-nav-col">
+            <div class="footer-nav-title">Halaman</div>
+            <a href="#beranda" class="footer-link">Beranda</a>
+            <a href="#fitur" class="footer-link">Fitur Utama</a>
+            <a href="#dokumentasi" class="footer-link">Dokumentasi</a>
+            <a href="#download" class="footer-link">Download APK</a>
+          </div>
+
+          <div class="footer-nav-col">
+            <div class="footer-nav-title">Tautan Komunitas</div>
+            <a href="https://github.com/ADIT3456/app-flashcard-hika" target="_blank" rel="noopener noreferrer" class="footer-link" aria-label="Repositori flashcard-hika di GitHub">GitHub Repository</a>
+            <a href="https://flashcardhika.my.id/sitemap.xml" class="footer-link" aria-label="Sitemap XML">Sitemap</a>
+            <a href="https://flashcardhika.my.id/robots.txt" class="footer-link" aria-label="Robots TXT">Robots.txt</a>
+          </div>
+        </div>
+      </div>
+
+      <div class="footer-bottom">
+        <p>&copy; 2026 flashcard-hika. Dibuat untuk pembelajar bahasa Jepang pemula.</p>
+        <p>Web ini dibuat oleh <a href="https://www.linkedin.com/in/adit-riyawan-05b96930a/" target="_blank" rel="noopener noreferrer" class="footer-link" style="color: #60a5fa; text-decoration: underline;" aria-label="Profil LinkedIn Adit Riyawan">Adit Riyawan</a></p>
+      </div>
+    </div>
+  </footer>
+
+</body>
+</html>
