@@ -115,7 +115,7 @@ code {
   position: sticky;
   top: 0;
   z-index: 50;
-  background-color: rgba(238, 244, 255, 0.96);
+  background-color: rgba(238, 244, 255, 0.99);
   border-bottom: 1px solid var(--border);
 }
 
